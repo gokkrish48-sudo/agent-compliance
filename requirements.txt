@@ -1,0 +1,11 @@
+langgraph
+openai
+pydantic
+pymupdf
+python-docx
+psycopg2-binary
+pgvector
+sentence-transformers
+fastapi
+uvicorn
+pytest
